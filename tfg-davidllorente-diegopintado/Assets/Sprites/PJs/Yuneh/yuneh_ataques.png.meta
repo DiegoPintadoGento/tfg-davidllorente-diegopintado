@@ -1,0 +1,2951 @@
+fileFormatVersion: 2
+guid: 60ca1a2f3c501c146a25bd364b7dff93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3788088726707313637
+    second: yuneh_ataques_0
+  - first:
+      213: -6338165327495035324
+    second: yuneh_ataques_1
+  - first:
+      213: 1720687936522570286
+    second: yuneh_ataques_2
+  - first:
+      213: -4481385787087040424
+    second: yuneh_ataques_3
+  - first:
+      213: -2626299362725522599
+    second: yuneh_ataques_4
+  - first:
+      213: -706422047694256205
+    second: yuneh_ataques_5
+  - first:
+      213: -4129366848709356527
+    second: yuneh_ataques_6
+  - first:
+      213: -5572029425103027596
+    second: yuneh_ataques_7
+  - first:
+      213: 3147983664274485094
+    second: yuneh_ataques_8
+  - first:
+      213: -5026690738162004777
+    second: yuneh_ataques_9
+  - first:
+      213: 4610673091977848371
+    second: yuneh_ataques_10
+  - first:
+      213: -2008788617078514693
+    second: yuneh_ataques_11
+  - first:
+      213: -5353402987415751059
+    second: yuneh_ataques_12
+  - first:
+      213: -8677580149560909876
+    second: yuneh_ataques_13
+  - first:
+      213: -119648221647382762
+    second: yuneh_ataques_14
+  - first:
+      213: -6470613958955052615
+    second: yuneh_ataques_15
+  - first:
+      213: -7319687191301470259
+    second: yuneh_ataques_16
+  - first:
+      213: -7096355035509580571
+    second: yuneh_ataques_17
+  - first:
+      213: 2196931510157234581
+    second: yuneh_ataques_18
+  - first:
+      213: 427692019850311141
+    second: yuneh_ataques_19
+  - first:
+      213: 1979026975948272646
+    second: yuneh_ataques_20
+  - first:
+      213: 5755068238045170270
+    second: yuneh_ataques_21
+  - first:
+      213: -4724881547605110981
+    second: yuneh_ataques_22
+  - first:
+      213: 6246259620867326583
+    second: yuneh_ataques_23
+  - first:
+      213: 1646091406008141005
+    second: yuneh_ataques_24
+  - first:
+      213: 8085608483486638524
+    second: yuneh_ataques_25
+  - first:
+      213: -119333027825507553
+    second: yuneh_ataques_26
+  - first:
+      213: 2031100307048798439
+    second: yuneh_ataques_27
+  - first:
+      213: -6375235835766960516
+    second: yuneh_ataques_28
+  - first:
+      213: -8639193229538887330
+    second: yuneh_ataques_29
+  - first:
+      213: -5265312981663112583
+    second: yuneh_ataques_30
+  - first:
+      213: -3057434728199803543
+    second: yuneh_ataques_31
+  - first:
+      213: -6559860403208665334
+    second: yuneh_ataques_32
+  - first:
+      213: -5371625219644295301
+    second: yuneh_ataques_33
+  - first:
+      213: -25994115971477469
+    second: yuneh_ataques_34
+  - first:
+      213: -4617666733878213377
+    second: yuneh_ataques_35
+  - first:
+      213: 2059159933410458206
+    second: yuneh_ataques_36
+  - first:
+      213: -4599108499956150513
+    second: yuneh_ataques_37
+  - first:
+      213: 8499768873924999712
+    second: yuneh_ataques_38
+  - first:
+      213: -76525063890819442
+    second: yuneh_ataques_39
+  - first:
+      213: 6297378830997559943
+    second: yuneh_ataques_40
+  - first:
+      213: -1263991718694720348
+    second: yuneh_ataques_41
+  - first:
+      213: -2215290447648117519
+    second: yuneh_ataques_42
+  - first:
+      213: 1471912945753874344
+    second: yuneh_ataques_43
+  - first:
+      213: -6811394265996664896
+    second: yuneh_ataques_44
+  - first:
+      213: -2092016230301077145
+    second: yuneh_ataques_45
+  - first:
+      213: 8192920347227908907
+    second: yuneh_ataques_46
+  - first:
+      213: 7781711937334181104
+    second: yuneh_ataques_47
+  - first:
+      213: 3390663445237559637
+    second: yuneh_ataques_48
+  - first:
+      213: 138723230349702217
+    second: yuneh_ataques_49
+  - first:
+      213: -3653141894166180687
+    second: yuneh_ataques_50
+  - first:
+      213: 3898309258833492639
+    second: yuneh_ataques_51
+  - first:
+      213: -8906519247937204848
+    second: yuneh_ataques_52
+  - first:
+      213: 6549212493708471550
+    second: yuneh_ataques_53
+  - first:
+      213: -8799412513956173832
+    second: yuneh_ataques_54
+  - first:
+      213: -1321815708029244274
+    second: yuneh_ataques_55
+  - first:
+      213: 1989136837209537499
+    second: yuneh_ataques_56
+  - first:
+      213: -562639916689215236
+    second: yuneh_ataques_57
+  - first:
+      213: 6630089405375587233
+    second: yuneh_ataques_58
+  - first:
+      213: 3853271118988581368
+    second: yuneh_ataques_59
+  - first:
+      213: 8932052293496723846
+    second: yuneh_ataques_60
+  - first:
+      213: -20456733679390811
+    second: yuneh_ataques_61
+  - first:
+      213: -3992393432184205726
+    second: yuneh_ataques_62
+  - first:
+      213: -9107092731423269986
+    second: yuneh_ataques_63
+  - first:
+      213: 6782886479213692620
+    second: yuneh_ataques_64
+  - first:
+      213: -5080123650720876398
+    second: yuneh_ataques_65
+  - first:
+      213: -6045755580063877874
+    second: yuneh_ataques_66
+  - first:
+      213: -9142782003733204408
+    second: yuneh_ataques_67
+  - first:
+      213: 3616587627473388971
+    second: yuneh_ataques_68
+  - first:
+      213: 2018945593857789569
+    second: yuneh_ataques_69
+  - first:
+      213: 6746180979271008360
+    second: yuneh_ataques_70
+  - first:
+      213: -3123124682095705656
+    second: yuneh_ataques_71
+  - first:
+      213: -1028330927054451359
+    second: yuneh_ataques_72
+  - first:
+      213: 4539000912717412263
+    second: yuneh_ataques_73
+  - first:
+      213: 1753929051131307886
+    second: yuneh_ataques_74
+  - first:
+      213: -7351193564664785987
+    second: yuneh_ataques_75
+  - first:
+      213: 348267169153022761
+    second: yuneh_ataques_76
+  - first:
+      213: -7230320802942731008
+    second: yuneh_ataques_77
+  - first:
+      213: 7335657953178811415
+    second: yuneh_ataques_78
+  - first:
+      213: -56824040085046394
+    second: yuneh_ataques_79
+  - first:
+      213: -8020846128401187602
+    second: yuneh_ataques_80
+  - first:
+      213: 4131803217152721298
+    second: yuneh_ataques_81
+  - first:
+      213: 9217955884240947771
+    second: yuneh_ataques_82
+  - first:
+      213: 665098147140678224
+    second: yuneh_ataques_83
+  - first:
+      213: -1020155186855900136
+    second: yuneh_ataques_84
+  - first:
+      213: -375628008998865744
+    second: yuneh_ataques_85
+  - first:
+      213: 5882441576537657641
+    second: yuneh_ataques_86
+  - first:
+      213: 1246578849526656449
+    second: yuneh_ataques_87
+  - first:
+      213: -4917929464036209963
+    second: yuneh_ataques_88
+  - first:
+      213: -564546719350160243
+    second: yuneh_ataques_89
+  - first:
+      213: -8334533896248869447
+    second: yuneh_ataques_90
+  - first:
+      213: 4234415390498695077
+    second: yuneh_ataques_91
+  - first:
+      213: -7577632152601271643
+    second: yuneh_ataques_92
+  - first:
+      213: -508683545630896238
+    second: yuneh_ataques_93
+  - first:
+      213: 2857061945340400955
+    second: yuneh_ataques_94
+  - first:
+      213: -553670091262664668
+    second: yuneh_ataques_95
+  - first:
+      213: 8852523587859954848
+    second: yuneh_ataques_96
+  - first:
+      213: 1885330452682666272
+    second: yuneh_ataques_97
+  - first:
+      213: 211579344762824646
+    second: yuneh_ataques_98
+  - first:
+      213: -5095090503801292282
+    second: yuneh_ataques_99
+  - first:
+      213: 6918741044593748118
+    second: yuneh_ataques_100
+  - first:
+      213: 8780413247348128687
+    second: yuneh_ataques_101
+  - first:
+      213: 6692489481582915480
+    second: yuneh_ataques_102
+  - first:
+      213: 1419619417747491691
+    second: yuneh_ataques_103
+  - first:
+      213: -325160171149922158
+    second: yuneh_ataques_104
+  - first:
+      213: 635576889340790496
+    second: yuneh_ataques_105
+  - first:
+      213: -2356482396084399735
+    second: yuneh_ataques_106
+  - first:
+      213: -1761764379112888938
+    second: yuneh_ataques_107
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: yuneh_ataques_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 576
+        width: 74
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb1d0570aef19430800000000000000
+      internalID: 3788088726707313637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_1
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 577
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44606f637305a08a0800000000000000
+      internalID: -6338165327495035324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_2
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 577
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a4ab9cf8c11e710800000000000000
+      internalID: 1720687936522570286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_3
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 575
+        width: 74
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850513bbe5beec1c0800000000000000
+      internalID: -4481385787087040424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_4
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 496
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95319e2f4a28d8bd0800000000000000
+      internalID: -2626299362725522599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_5
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 511
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b70ea1f3e84236f0800000000000000
+      internalID: -706422047694256205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 512
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114976bbaba81b6c0800000000000000
+      internalID: -4129366848709356527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_7
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 509
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472c5be72cc2ca2b0800000000000000
+      internalID: -5572029425103027596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_8
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 492
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f20d3c672efab20800000000000000
+      internalID: 3147983664274485094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_9
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 491
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc8b1cf76b9d3ab0800000000000000
+      internalID: -5026690738162004777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_10
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 487
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336aaceafb66cff30800000000000000
+      internalID: 4610673091977848371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_11
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 487
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbdf2255695f14e0800000000000000
+      internalID: -2008788617078514693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_12
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 495
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66b193b854e4b5b0800000000000000
+      internalID: -5353402987415751059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_13
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 487
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfd07b64da039780800000000000000
+      internalID: -8677580149560909876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_14
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 489
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61753ba839ce65ef0800000000000000
+      internalID: -119648221647382762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_15
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 493
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1dcc913e2c336a0800000000000000
+      internalID: -6470613958955052615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_16
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 495
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7cf77e74f3b6a90800000000000000
+      internalID: -7319687191301470259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_17
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 493
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec956c71bea48d90800000000000000
+      internalID: -7096355035509580571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_18
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 495
+        width: 66
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591d8c291911d7e10800000000000000
+      internalID: 2196931510157234581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_19
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 495
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5727440a77fe500800000000000000
+      internalID: 427692019850311141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_20
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 495
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604ff4e9c8ae67b10800000000000000
+      internalID: 1979026975948272646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_21
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 489
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ac0d2221c1edf40800000000000000
+      internalID: 5755068238045170270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_22
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 489
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f03351449dd6eb0800000000000000
+      internalID: -4724881547605110981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_23
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 493
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772c9a4f70c2fa650800000000000000
+      internalID: 6246259620867326583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_24
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 493
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc440f2996718d610800000000000000
+      internalID: 1646091406008141005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_25
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 399
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb12b1b831ad53070800000000000000
+      internalID: 8085608483486638524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_26
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 415
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f132d725e3b085ef0800000000000000
+      internalID: -119333027825507553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_27
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 416
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e894d0d7faef2c10800000000000000
+      internalID: 2031100307048798439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_28
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 412
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e05c9e8cc9687a0800000000000000
+      internalID: -6375235835766960516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_29
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 397
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59ff57b78b6b1880800000000000000
+      internalID: -8639193229538887330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_30
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 396
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972a7b07db9dde6b0800000000000000
+      internalID: -5265312981663112583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_31
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 392
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d25bd405fc195d0800000000000000
+      internalID: -3057434728199803543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_32
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 392
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07c89a08b1b6f4a0800000000000000
+      internalID: -6559860403208665334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_33
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 399
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b777294a2572475b0800000000000000
+      internalID: -5371625219644295301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_34
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 392
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320154f3d76a3aff0800000000000000
+      internalID: -25994115971477469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_35
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 398
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff40d0c2290caefb0800000000000000
+      internalID: -4617666733878213377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_36
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 394
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ab5aeac0b939c10800000000000000
+      internalID: 2059159933410458206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_37
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 398
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f42a8bf2fac20c0800000000000000
+      internalID: -4599108499956150513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_38
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 398
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ab833d1ce35f570800000000000000
+      internalID: 8499768873924999712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_39
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 399
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86af5e1cd020fef0800000000000000
+      internalID: -76525063890819442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_40
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 398
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a9cad8ea8c46750800000000000000
+      internalID: 6297378830997559943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_41
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 399
+        width: 66
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac6a209a36657ee0800000000000000
+      internalID: -1263991718694720348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_42
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 399
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc2e913315b141e0800000000000000
+      internalID: -2215290447648117519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_43
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 399
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af55ff86094d6410800000000000000
+      internalID: 1471912945753874344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_44
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 398
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfd22ed0011971a0800000000000000
+      internalID: -6811394265996664896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_45
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 394
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7617d80925aa7f2e0800000000000000
+      internalID: -2092016230301077145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_46
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 394
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2be699d5a913b170800000000000000
+      internalID: 8192920347227908907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_47
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 304
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc783917c13efb60800000000000000
+      internalID: 7781711937334181104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_48
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 319
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551794e507e0e0f20800000000000000
+      internalID: 3390663445237559637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_49
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 320
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944b6130b08dce100800000000000000
+      internalID: 138723230349702217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_50
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 317
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc802c6dce6d4dc0800000000000000
+      internalID: -3653141894166180687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_51
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 300
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9af265ed93991630800000000000000
+      internalID: 3898309258833492639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_52
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 299
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d0689ceefa56480800000000000000
+      internalID: -8906519247937204848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_53
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 295
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc2b06501a73ea50800000000000000
+      internalID: 6549212493708471550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_54
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 295
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7e38990f432e580800000000000000
+      internalID: -8799412513956173832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_55
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 304
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ca268ed97f7ade0800000000000000
+      internalID: -1321815708029244274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_56
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 295
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbb48f1a65da9b10800000000000000
+      internalID: 1989136837209537499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_57
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 304
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0b84d0af91138f0800000000000000
+      internalID: -562639916689215236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_58
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 301
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a32e7cbf2fc20c50800000000000000
+      internalID: 6630089405375587233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_59
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 304
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9169ecaa1997530800000000000000
+      internalID: 3853271118988581368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_60
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 301
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689d515ac3605fb70800000000000000
+      internalID: 8932052293496723846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_61
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 304
+        width: 66
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af66c785b257bff0800000000000000
+      internalID: -20456733679390811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_62
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 304
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ece07735b2898c0800000000000000
+      internalID: -3992393432184205726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_63
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 304
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b59f6896b1d9180800000000000000
+      internalID: -9107092731423269986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_64
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 297
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc60559c057a12e50800000000000000
+      internalID: 6782886479213692620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_65
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 297
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298b8bf8476cf79b0800000000000000
+      internalID: -5080123650720876398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_66
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 297
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05f47be459291ca0800000000000000
+      internalID: -6045755580063877874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_67
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 297
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842f5a845305e1180800000000000000
+      internalID: -9142782003733204408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_68
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 224
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5cf922943b03230800000000000000
+      internalID: 3616587627473388971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_69
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 224
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ecbbe125cb40c10800000000000000
+      internalID: 2018945593857789569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_70
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 224
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86002fb9bdf3f9d50800000000000000
+      internalID: 6746180979271008360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_71
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 224
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c14e6e06ae68a4d0800000000000000
+      internalID: -3123124682095705656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_72
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 224
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d0f5d5872aab1f0800000000000000
+      internalID: -1028330927054451359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_73
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 215
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7f1bd0845cdfe30800000000000000
+      internalID: 4539000912717412263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_74
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 201
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e676be5ed25375810800000000000000
+      internalID: 1753929051131307886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_75
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 191
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db39407b6605bf990800000000000000
+      internalID: -7351193564664785987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_76
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 191
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bfb48252b45d400800000000000000
+      internalID: 348267169153022761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_77
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 191
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d3b70a98db8ab90800000000000000
+      internalID: -7230320802942731008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_78
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 191
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cfdfcda0e7dc560800000000000000
+      internalID: 7335657953178811415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_79
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 224
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b370c26de163ff0800000000000000
+      internalID: -56824040085046394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_80
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 191
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec749641fa30b090800000000000000
+      internalID: -8020846128401187602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_81
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 127
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2914430822d175930800000000000000
+      internalID: 4131803217152721298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_82
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 127
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a4763b902ccef70800000000000000
+      internalID: 9217955884240947771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_83
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 127
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0523711bd37ea3900800000000000000
+      internalID: 665098147140678224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_84
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 127
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c8ea7334ea7d1f0800000000000000
+      internalID: -1020155186855900136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_85
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 127
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b47fe3e05089caf0800000000000000
+      internalID: -375628008998865744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_86
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 127
+        width: 46
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92114858271a2a150800000000000000
+      internalID: 5882441576537657641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_87
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 127
+        width: 55
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd2d86ebdcbc4110800000000000000
+      internalID: 1246578849526656449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_88
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 127
+        width: 56
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dac1b1753100cbb0800000000000000
+      internalID: -4917929464036209963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_89
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 127
+        width: 56
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d848506ffb35a28f0800000000000000
+      internalID: -564546719350160243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_90
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 127
+        width: 56
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd32a16499c55c80800000000000000
+      internalID: -8334533896248869447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_91
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 127
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72f1edc5aa3ca30800000000000000
+      internalID: 4234415390498695077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_92
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 134
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a26f9984b7d6d690800000000000000
+      internalID: -7577632152601271643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_93
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 127
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f8597a20bc0f8f0800000000000000
+      internalID: -508683545630896238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_94
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 135
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b351d41b3b256a720800000000000000
+      internalID: 2857061945340400955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_95
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 32
+        width: 30
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420e7874cf7f058f0800000000000000
+      internalID: -553670091262664668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_96
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 32
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acb82cec4b7ada70800000000000000
+      internalID: 8852523587859954848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_97
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 32
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021706cce0a0a2a10800000000000000
+      internalID: 1885330452682666272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_98
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 32
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7e5660b4eafe200800000000000000
+      internalID: 211579344762824646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_99
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 32
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a35768e2a9a49b0800000000000000
+      internalID: -5095090503801292282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_100
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 74
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698ecefa25e440060800000000000000
+      internalID: 6918741044593748118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_101
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 32
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabb15de35b4ad970800000000000000
+      internalID: 8780413247348128687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_102
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 32
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fa9c4a9bf70ec50800000000000000
+      internalID: 6692489481582915480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_103
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 32
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b0617c65083b310800000000000000
+      internalID: 1419619417747491691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_104
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 32
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290f08f0c8ccc7bf0800000000000000
+      internalID: -325160171149922158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_105
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 32
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e60b9c30d502d800800000000000000
+      internalID: 635576889340790496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_106
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 32
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9819de5feb71c4fd0800000000000000
+      internalID: -2356482396084399735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuneh_ataques_107
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 32
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6952a05a1a4fc87e0800000000000000
+      internalID: -1761764379112888938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      yuneh_ataques_0: 3788088726707313637
+      yuneh_ataques_1: -6338165327495035324
+      yuneh_ataques_10: 4610673091977848371
+      yuneh_ataques_100: 6918741044593748118
+      yuneh_ataques_101: 8780413247348128687
+      yuneh_ataques_102: 6692489481582915480
+      yuneh_ataques_103: 1419619417747491691
+      yuneh_ataques_104: -325160171149922158
+      yuneh_ataques_105: 635576889340790496
+      yuneh_ataques_106: -2356482396084399735
+      yuneh_ataques_107: -1761764379112888938
+      yuneh_ataques_11: -2008788617078514693
+      yuneh_ataques_12: -5353402987415751059
+      yuneh_ataques_13: -8677580149560909876
+      yuneh_ataques_14: -119648221647382762
+      yuneh_ataques_15: -6470613958955052615
+      yuneh_ataques_16: -7319687191301470259
+      yuneh_ataques_17: -7096355035509580571
+      yuneh_ataques_18: 2196931510157234581
+      yuneh_ataques_19: 427692019850311141
+      yuneh_ataques_2: 1720687936522570286
+      yuneh_ataques_20: 1979026975948272646
+      yuneh_ataques_21: 5755068238045170270
+      yuneh_ataques_22: -4724881547605110981
+      yuneh_ataques_23: 6246259620867326583
+      yuneh_ataques_24: 1646091406008141005
+      yuneh_ataques_25: 8085608483486638524
+      yuneh_ataques_26: -119333027825507553
+      yuneh_ataques_27: 2031100307048798439
+      yuneh_ataques_28: -6375235835766960516
+      yuneh_ataques_29: -8639193229538887330
+      yuneh_ataques_3: -4481385787087040424
+      yuneh_ataques_30: -5265312981663112583
+      yuneh_ataques_31: -3057434728199803543
+      yuneh_ataques_32: -6559860403208665334
+      yuneh_ataques_33: -5371625219644295301
+      yuneh_ataques_34: -25994115971477469
+      yuneh_ataques_35: -4617666733878213377
+      yuneh_ataques_36: 2059159933410458206
+      yuneh_ataques_37: -4599108499956150513
+      yuneh_ataques_38: 8499768873924999712
+      yuneh_ataques_39: -76525063890819442
+      yuneh_ataques_4: -2626299362725522599
+      yuneh_ataques_40: 6297378830997559943
+      yuneh_ataques_41: -1263991718694720348
+      yuneh_ataques_42: -2215290447648117519
+      yuneh_ataques_43: 1471912945753874344
+      yuneh_ataques_44: -6811394265996664896
+      yuneh_ataques_45: -2092016230301077145
+      yuneh_ataques_46: 8192920347227908907
+      yuneh_ataques_47: 7781711937334181104
+      yuneh_ataques_48: 3390663445237559637
+      yuneh_ataques_49: 138723230349702217
+      yuneh_ataques_5: -706422047694256205
+      yuneh_ataques_50: -3653141894166180687
+      yuneh_ataques_51: 3898309258833492639
+      yuneh_ataques_52: -8906519247937204848
+      yuneh_ataques_53: 6549212493708471550
+      yuneh_ataques_54: -8799412513956173832
+      yuneh_ataques_55: -1321815708029244274
+      yuneh_ataques_56: 1989136837209537499
+      yuneh_ataques_57: -562639916689215236
+      yuneh_ataques_58: 6630089405375587233
+      yuneh_ataques_59: 3853271118988581368
+      yuneh_ataques_6: -4129366848709356527
+      yuneh_ataques_60: 8932052293496723846
+      yuneh_ataques_61: -20456733679390811
+      yuneh_ataques_62: -3992393432184205726
+      yuneh_ataques_63: -9107092731423269986
+      yuneh_ataques_64: 6782886479213692620
+      yuneh_ataques_65: -5080123650720876398
+      yuneh_ataques_66: -6045755580063877874
+      yuneh_ataques_67: -9142782003733204408
+      yuneh_ataques_68: 3616587627473388971
+      yuneh_ataques_69: 2018945593857789569
+      yuneh_ataques_7: -5572029425103027596
+      yuneh_ataques_70: 6746180979271008360
+      yuneh_ataques_71: -3123124682095705656
+      yuneh_ataques_72: -1028330927054451359
+      yuneh_ataques_73: 4539000912717412263
+      yuneh_ataques_74: 1753929051131307886
+      yuneh_ataques_75: -7351193564664785987
+      yuneh_ataques_76: 348267169153022761
+      yuneh_ataques_77: -7230320802942731008
+      yuneh_ataques_78: 7335657953178811415
+      yuneh_ataques_79: -56824040085046394
+      yuneh_ataques_8: 3147983664274485094
+      yuneh_ataques_80: -8020846128401187602
+      yuneh_ataques_81: 4131803217152721298
+      yuneh_ataques_82: 9217955884240947771
+      yuneh_ataques_83: 665098147140678224
+      yuneh_ataques_84: -1020155186855900136
+      yuneh_ataques_85: -375628008998865744
+      yuneh_ataques_86: 5882441576537657641
+      yuneh_ataques_87: 1246578849526656449
+      yuneh_ataques_88: -4917929464036209963
+      yuneh_ataques_89: -564546719350160243
+      yuneh_ataques_9: -5026690738162004777
+      yuneh_ataques_90: -8334533896248869447
+      yuneh_ataques_91: 4234415390498695077
+      yuneh_ataques_92: -7577632152601271643
+      yuneh_ataques_93: -508683545630896238
+      yuneh_ataques_94: 2857061945340400955
+      yuneh_ataques_95: -553670091262664668
+      yuneh_ataques_96: 8852523587859954848
+      yuneh_ataques_97: 1885330452682666272
+      yuneh_ataques_98: 211579344762824646
+      yuneh_ataques_99: -5095090503801292282
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

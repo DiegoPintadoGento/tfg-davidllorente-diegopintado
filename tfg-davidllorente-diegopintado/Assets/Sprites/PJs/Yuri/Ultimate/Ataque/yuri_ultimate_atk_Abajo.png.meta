@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 8514bafd1f00f294f9d96b4e322e10de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 999217032378596106
+    second: yuri_ultimate_atk_Abajo_0
+  - first:
+      213: 6184370893149196009
+    second: yuri_ultimate_atk_Abajo_1
+  - first:
+      213: -254005541501527834
+    second: yuri_ultimate_atk_Abajo_2
+  - first:
+      213: -4416220384652162960
+    second: yuri_ultimate_atk_Abajo_3
+  - first:
+      213: 6900824480035529283
+    second: yuri_ultimate_atk_Abajo_4
+  - first:
+      213: -7104302113403271462
+    second: yuri_ultimate_atk_Abajo_5
+  - first:
+      213: 5607136671327718850
+    second: yuri_ultimate_atk_Abajo_6
+  - first:
+      213: 9164092815308096295
+    second: yuri_ultimate_atk_Abajo_7
+  - first:
+      213: 7603852174380369093
+    second: yuri_ultimate_atk_Abajo_8
+  - first:
+      213: -8667019578931114631
+    second: yuri_ultimate_atk_Abajo_9
+  - first:
+      213: -3527525369812698219
+    second: yuri_ultimate_atk_Abajo_10
+  - first:
+      213: 7433491693959386515
+    second: yuri_ultimate_atk_Abajo_11
+  - first:
+      213: 2815819849344203377
+    second: yuri_ultimate_atk_Abajo_12
+  - first:
+      213: -7102923638738350737
+    second: yuri_ultimate_atk_Abajo_13
+  - first:
+      213: 5481148171651004721
+    second: yuri_ultimate_atk_Abajo_14
+  - first:
+      213: 6539432273269818423
+    second: yuri_ultimate_atk_Abajo_15
+  - first:
+      213: 4243187237679693652
+    second: yuri_ultimate_atk_Abajo_16
+  - first:
+      213: 8000995196458493778
+    second: yuri_ultimate_atk_Abajo_17
+  - first:
+      213: 8124177952649937668
+    second: yuri_ultimate_atk_Abajo_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 30
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b327cc89eeddd00800000000000000
+      internalID: 999217032378596106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_1
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 27
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee4c65af8c43d550800000000000000
+      internalID: 6184370893149196009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_2
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e812d74e47997cf0800000000000000
+      internalID: -254005541501527834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_3
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 27
+        width: 18
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07808f255fe66b2c0800000000000000
+      internalID: -4416220384652162960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_4
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 30
+        width: 18
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34266dd6d47a4cf50800000000000000
+      internalID: 6900824480035529283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_5
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 31
+        width: 17
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad68a893ed2786d90800000000000000
+      internalID: -7104302113403271462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_6
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 32
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd0e8d381d80dd40800000000000000
+      internalID: 5607136671327718850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_7
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 32
+        width: 49
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7230621bcd56d2f70800000000000000
+      internalID: 9164092815308096295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_8
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 32
+        width: 49
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c40682044f468960800000000000000
+      internalID: 7603852174380369093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_9
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 25
+        width: 87
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d8470ec9f88b780800000000000000
+      internalID: -8667019578931114631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_10
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 32
+        width: 49
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59bb224ad56bb0fc0800000000000000
+      internalID: -3527525369812698219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_11
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 32
+        width: 49
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3951443bf41192760800000000000000
+      internalID: 7433491693959386515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_12
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 31
+        width: 19
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ab7afeb3dc31720800000000000000
+      internalID: 2815819849344203377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_13
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 32
+        width: 16
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d864e55985d6d90800000000000000
+      internalID: -7102923638738350737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_14
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 32
+        width: 16
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1393a84c833f01c40800000000000000
+      internalID: 5481148171651004721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_15
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 8
+        width: 16
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73409f0510bb0ca50800000000000000
+      internalID: 6539432273269818423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_16
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 8
+        width: 16
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f7e51bf44d2ea30800000000000000
+      internalID: 4243187237679693652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_17
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 5
+        width: 16
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257e3867dbe390f60800000000000000
+      internalID: 8000995196458493778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Abajo_18
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 9
+        width: 16
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40382cfddc0eeb070800000000000000
+      internalID: 8124177952649937668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      yuri_ultimate_atk_Abajo_0: 999217032378596106
+      yuri_ultimate_atk_Abajo_1: 6184370893149196009
+      yuri_ultimate_atk_Abajo_10: -3527525369812698219
+      yuri_ultimate_atk_Abajo_11: 7433491693959386515
+      yuri_ultimate_atk_Abajo_12: 2815819849344203377
+      yuri_ultimate_atk_Abajo_13: -7102923638738350737
+      yuri_ultimate_atk_Abajo_14: 5481148171651004721
+      yuri_ultimate_atk_Abajo_15: 6539432273269818423
+      yuri_ultimate_atk_Abajo_16: 4243187237679693652
+      yuri_ultimate_atk_Abajo_17: 8000995196458493778
+      yuri_ultimate_atk_Abajo_18: 8124177952649937668
+      yuri_ultimate_atk_Abajo_2: -254005541501527834
+      yuri_ultimate_atk_Abajo_3: -4416220384652162960
+      yuri_ultimate_atk_Abajo_4: 6900824480035529283
+      yuri_ultimate_atk_Abajo_5: -7104302113403271462
+      yuri_ultimate_atk_Abajo_6: 5607136671327718850
+      yuri_ultimate_atk_Abajo_7: 9164092815308096295
+      yuri_ultimate_atk_Abajo_8: 7603852174380369093
+      yuri_ultimate_atk_Abajo_9: -8667019578931114631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1235 @@
+fileFormatVersion: 2
+guid: 7e4579cb74d19a448a0b72318bd9ce3d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8076804927047980485
+    second: hyvatia_0
+  - first:
+      213: -41792738476837016
+    second: hyvatia_1
+  - first:
+      213: -5266771474579570305
+    second: hyvatia_2
+  - first:
+      213: 3211845021697204705
+    second: hyvatia_3
+  - first:
+      213: -2312116168456435091
+    second: hyvatia_4
+  - first:
+      213: 8235594523279204174
+    second: hyvatia_5
+  - first:
+      213: 3479021264818909962
+    second: hyvatia_6
+  - first:
+      213: -3312135518019813497
+    second: hyvatia_7
+  - first:
+      213: 8546828909844069860
+    second: hyvatia_8
+  - first:
+      213: 3391982723458654766
+    second: hyvatia_9
+  - first:
+      213: 3293125000634458959
+    second: hyvatia_10
+  - first:
+      213: 2316098967613747929
+    second: hyvatia_11
+  - first:
+      213: 371414706064783475
+    second: hyvatia_12
+  - first:
+      213: -5059627902427050037
+    second: hyvatia_13
+  - first:
+      213: -7225310399361266959
+    second: hyvatia_14
+  - first:
+      213: -3112397748149515229
+    second: hyvatia_15
+  - first:
+      213: 7795691005015989914
+    second: hyvatia_16
+  - first:
+      213: -4373945758026066805
+    second: hyvatia_17
+  - first:
+      213: 3345071582939297047
+    second: hyvatia_18
+  - first:
+      213: -3235457233014327981
+    second: hyvatia_19
+  - first:
+      213: -2579941548376530933
+    second: hyvatia_20
+  - first:
+      213: 6515020697255521580
+    second: hyvatia_21
+  - first:
+      213: -5175119323710082842
+    second: hyvatia_22
+  - first:
+      213: -8414883607642064880
+    second: hyvatia_23
+  - first:
+      213: 5353726837719393661
+    second: hyvatia_24
+  - first:
+      213: 5133637832882046047
+    second: hyvatia_25
+  - first:
+      213: -1171713197696792071
+    second: hyvatia_26
+  - first:
+      213: 6942899430759732958
+    second: hyvatia_27
+  - first:
+      213: -7242024185637201398
+    second: hyvatia_28
+  - first:
+      213: 6008843342149695235
+    second: hyvatia_29
+  - first:
+      213: -2188649137060657030
+    second: hyvatia_30
+  - first:
+      213: -4269414845765231981
+    second: hyvatia_31
+  - first:
+      213: 2166173763941624015
+    second: hyvatia_32
+  - first:
+      213: -3773108535234820961
+    second: hyvatia_33
+  - first:
+      213: -8444440643850608797
+    second: hyvatia_34
+  - first:
+      213: 8101728967641013961
+    second: hyvatia_35
+  - first:
+      213: 5404208700519426460
+    second: hyvatia_36
+  - first:
+      213: 8876893758750871305
+    second: hyvatia_37
+  - first:
+      213: 5358266037577264074
+    second: hyvatia_38
+  - first:
+      213: -4150399213194899940
+    second: hyvatia_39
+  - first:
+      213: 5177326799474878699
+    second: hyvatia_40
+  - first:
+      213: 9143393858893922820
+    second: hyvatia_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hyvatia_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5d1d4d943961070800000000000000
+      internalID: 8076804927047980485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867b5ecc9b58b6ff0800000000000000
+      internalID: -41792738476837016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7146889f3ba8e6b0800000000000000
+      internalID: -5266771474579570305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_3
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e16ed7b704c29c20800000000000000
+      internalID: 3211845021697204705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_4
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a87bb4896b9efd0800000000000000
+      internalID: -2312116168456435091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_5
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f953ab595ba4270800000000000000
+      internalID: 8235594523279204174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_6
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03bf8f5867f74030800000000000000
+      internalID: 3479021264818909962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_7
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f79787b4ee802d0800000000000000
+      internalID: -3312135518019813497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_8
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed7b474c9f6c9670800000000000000
+      internalID: 8546828909844069860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_9
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22e304c05eb21f20800000000000000
+      internalID: 3391982723458654766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_10
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4366c78db783bd20800000000000000
+      internalID: 3293125000634458959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_11
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 336
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d234456dbf642020800000000000000
+      internalID: 2316098967613747929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378f85315b7872500800000000000000
+      internalID: 371414706064783475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_13
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf4e24da3798c9b0800000000000000
+      internalID: -5059627902427050037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_14
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fac22e197a8abb90800000000000000
+      internalID: -7225310399361266959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c82ddfcba8ec4d0800000000000000
+      internalID: -3112397748149515229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_16
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e9fac6aabdf2c60800000000000000
+      internalID: 7795691005015989914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_17
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84970ad18f9c43c0800000000000000
+      internalID: -4373945758026066805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_18
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715b959b1e41c6e20800000000000000
+      internalID: 3345071582939297047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_19
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355763ce9c85913d0800000000000000
+      internalID: -3235457233014327981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_20
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00eeb3b4d4323cd0800000000000000
+      internalID: -2579941548376530933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_21
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dab3c5ec00a6a50800000000000000
+      internalID: 6515020697255521580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_22
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e03000e4684e28b0800000000000000
+      internalID: -5175119323710082842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_23
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018bc3c51f3583b80800000000000000
+      internalID: -8414883607642064880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_24
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d756db291324c4a40800000000000000
+      internalID: 5353726837719393661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_25
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54c07ae8685e3740800000000000000
+      internalID: 5133637832882046047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_26
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f945a00e0d3dbfe0800000000000000
+      internalID: -1171713197696792071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_27
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed612b94f322a5060800000000000000
+      internalID: 6942899430759732958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a9e408f592f7b90800000000000000
+      internalID: -7242024185637201398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_29
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307bdc7fe23b36350800000000000000
+      internalID: 6008843342149695235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_30
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78c88fa43b50a1e0800000000000000
+      internalID: -2188649137060657030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_31
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a526f61ddffb4c0800000000000000
+      internalID: -4269414845765231981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_32
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8e289bf8bcf0e10800000000000000
+      internalID: 2166173763941624015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_33
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94855a27c933abc0800000000000000
+      internalID: -3773108535234820961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_34
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fd96899f15fca80800000000000000
+      internalID: -8444440643850608797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_35
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 208
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce1cbe329f1f6070800000000000000
+      internalID: 8101728967641013961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_36
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 144
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99298e2e2b9ffa40800000000000000
+      internalID: 5404208700519426460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_37
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 144
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f4a3f77df013b70800000000000000
+      internalID: 8876893758750871305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_38
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 79
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb25d562926c5a40800000000000000
+      internalID: 5358266037577264074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_39
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 79
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e0575c7e1d666c0800000000000000
+      internalID: -4150399213194899940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_40
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 16
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be86fc02b4f89d740800000000000000
+      internalID: 5177326799474878699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyvatia_41
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 16
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4024cd8554cd3ee70800000000000000
+      internalID: 9143393858893922820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hyvatia_0: 8076804927047980485
+      hyvatia_1: -41792738476837016
+      hyvatia_10: 3293125000634458959
+      hyvatia_11: 2316098967613747929
+      hyvatia_12: 371414706064783475
+      hyvatia_13: -5059627902427050037
+      hyvatia_14: -7225310399361266959
+      hyvatia_15: -3112397748149515229
+      hyvatia_16: 7795691005015989914
+      hyvatia_17: -4373945758026066805
+      hyvatia_18: 3345071582939297047
+      hyvatia_19: -3235457233014327981
+      hyvatia_2: -5266771474579570305
+      hyvatia_20: -2579941548376530933
+      hyvatia_21: 6515020697255521580
+      hyvatia_22: -5175119323710082842
+      hyvatia_23: -8414883607642064880
+      hyvatia_24: 5353726837719393661
+      hyvatia_25: 5133637832882046047
+      hyvatia_26: -1171713197696792071
+      hyvatia_27: 6942899430759732958
+      hyvatia_28: -7242024185637201398
+      hyvatia_29: 6008843342149695235
+      hyvatia_3: 3211845021697204705
+      hyvatia_30: -2188649137060657030
+      hyvatia_31: -4269414845765231981
+      hyvatia_32: 2166173763941624015
+      hyvatia_33: -3773108535234820961
+      hyvatia_34: -8444440643850608797
+      hyvatia_35: 8101728967641013961
+      hyvatia_36: 5404208700519426460
+      hyvatia_37: 8876893758750871305
+      hyvatia_38: 5358266037577264074
+      hyvatia_39: -4150399213194899940
+      hyvatia_4: -2312116168456435091
+      hyvatia_40: 5177326799474878699
+      hyvatia_41: 9143393858893922820
+      hyvatia_5: 8235594523279204174
+      hyvatia_6: 3479021264818909962
+      hyvatia_7: -3312135518019813497
+      hyvatia_8: 8546828909844069860
+      hyvatia_9: 3391982723458654766
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

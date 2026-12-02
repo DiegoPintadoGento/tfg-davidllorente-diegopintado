@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: a6a273dafbfbb264c821aee313c273a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4814165364948680222
+    second: yuri_ultimate_atk_Izquierda_0
+  - first:
+      213: 8821942051350243979
+    second: yuri_ultimate_atk_Izquierda_1
+  - first:
+      213: 8076961725416437499
+    second: yuri_ultimate_atk_Izquierda_2
+  - first:
+      213: -4890795028047422113
+    second: yuri_ultimate_atk_Izquierda_3
+  - first:
+      213: 8697740681107687289
+    second: yuri_ultimate_atk_Izquierda_4
+  - first:
+      213: 1451298834778271170
+    second: yuri_ultimate_atk_Izquierda_5
+  - first:
+      213: -1969336448126738265
+    second: yuri_ultimate_atk_Izquierda_6
+  - first:
+      213: -2824303479231328588
+    second: yuri_ultimate_atk_Izquierda_7
+  - first:
+      213: -7955355299526916858
+    second: yuri_ultimate_atk_Izquierda_8
+  - first:
+      213: -1457898227214222356
+    second: yuri_ultimate_atk_Izquierda_9
+  - first:
+      213: 7811692853858975081
+    second: yuri_ultimate_atk_Izquierda_10
+  - first:
+      213: -8938600533392371135
+    second: yuri_ultimate_atk_Izquierda_11
+  - first:
+      213: 7254866211801749166
+    second: yuri_ultimate_atk_Izquierda_12
+  - first:
+      213: 7453147792814367419
+    second: yuri_ultimate_atk_Izquierda_13
+  - first:
+      213: -1678916736647966076
+    second: yuri_ultimate_atk_Izquierda_14
+  - first:
+      213: 1479514121145350662
+    second: yuri_ultimate_atk_Izquierda_15
+  - first:
+      213: -1227862074129275242
+    second: yuri_ultimate_atk_Izquierda_16
+  - first:
+      213: -4911497144326495892
+    second: yuri_ultimate_atk_Izquierda_17
+  - first:
+      213: -299251229226977352
+    second: yuri_ultimate_atk_Izquierda_18
+  - first:
+      213: 777016943518692288
+    second: yuri_ultimate_atk_Izquierda_19
+  - first:
+      213: -4019432595076337170
+    second: yuri_ultimate_atk_Izquierda_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 29
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1ce3c6b16a03db0800000000000000
+      internalID: -4814165364948680222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_1
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 26
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8aefc71e85dd6a70800000000000000
+      internalID: 8821942051350243979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 9
+        width: 48
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf67fdb45e1271070800000000000000
+      internalID: 8076961725416437499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_3
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 30
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d9cf3a5d7602cb0800000000000000
+      internalID: -4890795028047422113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_4
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 31
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97743ed111594b870800000000000000
+      internalID: 8697740681107687289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_5
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 31
+        width: 25
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cda5e5d99c042410800000000000000
+      internalID: 1451298834778271170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_6
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 29
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a02d263fe28ba4e0800000000000000
+      internalID: -1969336448126738265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_7
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 31
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be448e03fe0ec8d0800000000000000
+      internalID: -2824303479231328588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_8
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 31
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6054dad1186e89190800000000000000
+      internalID: -7955355299526916858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_9
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 3
+        width: 43
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb7930694184cbe0800000000000000
+      internalID: -1457898227214222356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_10
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 2
+        width: 27
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96db8b03345b86c60800000000000000
+      internalID: 7811692853858975081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_11
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 1
+        width: 17
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142d7027c26b3f380800000000000000
+      internalID: -8938600533392371135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_12
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 31
+        width: 17
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea65d67b1667ea460800000000000000
+      internalID: 7254866211801749166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_13
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 31
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2ef29dd66ee6760800000000000000
+      internalID: 7453147792814367419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_14
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 0
+        width: 20
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482d3a09f1a43b8e0800000000000000
+      internalID: -1678916736647966076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_15
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 31
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60afa0f114a488410800000000000000
+      internalID: 1479514121145350662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_16
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 31
+        width: 56
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696a956f2f1c5fee0800000000000000
+      internalID: -1227862074129275242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_17
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 31
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61e2159e5bd6dbb0800000000000000
+      internalID: -4911497144326495892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_18
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 31
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7b35fa798d8dbf0800000000000000
+      internalID: -299251229226977352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_19
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 0
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c334e61bc488ca00800000000000000
+      internalID: 777016943518692288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuri_ultimate_atk_Izquierda_20
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 0
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee139d3c95b1838c0800000000000000
+      internalID: -4019432595076337170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      yuri_ultimate_atk_Izquierda_0: -4814165364948680222
+      yuri_ultimate_atk_Izquierda_1: 8821942051350243979
+      yuri_ultimate_atk_Izquierda_10: 7811692853858975081
+      yuri_ultimate_atk_Izquierda_11: -8938600533392371135
+      yuri_ultimate_atk_Izquierda_12: 7254866211801749166
+      yuri_ultimate_atk_Izquierda_13: 7453147792814367419
+      yuri_ultimate_atk_Izquierda_14: -1678916736647966076
+      yuri_ultimate_atk_Izquierda_15: 1479514121145350662
+      yuri_ultimate_atk_Izquierda_16: -1227862074129275242
+      yuri_ultimate_atk_Izquierda_17: -4911497144326495892
+      yuri_ultimate_atk_Izquierda_18: -299251229226977352
+      yuri_ultimate_atk_Izquierda_19: 777016943518692288
+      yuri_ultimate_atk_Izquierda_2: 8076961725416437499
+      yuri_ultimate_atk_Izquierda_20: -4019432595076337170
+      yuri_ultimate_atk_Izquierda_3: -4890795028047422113
+      yuri_ultimate_atk_Izquierda_4: 8697740681107687289
+      yuri_ultimate_atk_Izquierda_5: 1451298834778271170
+      yuri_ultimate_atk_Izquierda_6: -1969336448126738265
+      yuri_ultimate_atk_Izquierda_7: -2824303479231328588
+      yuri_ultimate_atk_Izquierda_8: -7955355299526916858
+      yuri_ultimate_atk_Izquierda_9: -1457898227214222356
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
